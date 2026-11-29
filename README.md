@@ -9,6 +9,7 @@ Projelerin hiçbiri makine öğrenmesi kullanmıyor; hepsi klasik görüntü iş
 ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?logo=opencv&logoColor=white)
 ![scikit--image](https://img.shields.io/badge/scikit--image-F7931E)
 ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?logo=jupyter&logoColor=white)
+[![syntax check](https://github.com/sumeyyenuresin/PyimageSearch2/actions/workflows/syntax.yml/badge.svg)](https://github.com/sumeyyenuresin/PyimageSearch2/actions/workflows/syntax.yml)
 
 ## 📚 Projeler
 
